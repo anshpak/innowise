@@ -1,0 +1,10 @@
+D:\projects\tasks\project\src\main\java\org\example\App.java
+D:\projects\tasks\project\src\main\java\org\example\config\DatabaseConfig.java
+D:\projects\tasks\project\src\main\java\org\example\config\JpaAuditingConfig.java
+D:\projects\tasks\project\src\main\java\org\example\config\LiquibaseConfig.java
+D:\projects\tasks\project\src\main\java\org\example\model\BaseEntity.java
+D:\projects\tasks\project\src\main\java\org\example\model\Card.java
+D:\projects\tasks\project\src\main\java\org\example\model\User.java
+D:\projects\tasks\project\src\main\java\org\example\repository\CardRepository.java
+D:\projects\tasks\project\src\main\java\org\example\repository\UserRepository.java
+D:\projects\tasks\project\src\main\java\org\example\service\UserCardService.java

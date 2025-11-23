@@ -1,0 +1,10 @@
+org\example\model\User.class
+org\example\config\LiquibaseConfig.class
+org\example\model\BaseEntity.class
+org\example\config\DatabaseConfig.class
+org\example\repository\UserRepository.class
+org\example\repository\CardRepository.class
+org\example\model\Card.class
+org\example\service\UserCardService.class
+org\example\App.class
+org\example\config\JpaAuditingConfig.class
